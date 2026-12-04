@@ -71,6 +71,7 @@ nav div a:hover,nav div a:focus-visible{color:var(--ink)}
       <div class="cta">
         <a class="btn p" href="receipt-agent.html">Read the case study</a>
         <a class="btn" href="https://github.com/alihussien96/receipt-verification-agent">Code on GitHub</a>
+        <a class="btn" href="Ali-Ibrahim-Hussien-CV-EN.pdf" download>Download CV</a>
       </div>
     </div>
     <div class="stack" aria-hidden="true">
@@ -124,6 +125,7 @@ nav div a:hover,nav div a:focus-visible{color:var(--ink)}
 .card{border-top:2px solid var(--ink);padding-top:16px}
 .card h3{font-size:26px}
 .card p{margin:8px 0 0;color:var(--mute)}
+.card.wide{grid-column:1/-1}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .tags span{font-size:13px;padding:3px 9px;border-radius:3px;background:var(--panel)}
 @media(max-width:760px){.feat,.grid2{grid-template-columns:minmax(0,1fr)}}
@@ -159,6 +161,11 @@ nav div a:hover,nav div a:focus-visible{color:var(--ink)}
         <h3>Daily reconciliation bot</h3>
         <p>Captures opening balances across a main wallet and its sub-accounts, then computes each day's shortfall or surplus. Decimal arithmetic throughout, a read-only API client with token rotation, shipped as one binary built in Docker for Ubuntu 22.04.</p>
         <div class="tags"><span>Python</span><span>asyncio</span><span>SQLite</span><span>Docker</span><span>pytest</span></div>
+      </div>
+      <div class="card wide">
+        <h3>Live sports prediction platform</h3>
+        <p>Invite-only web app where players predict football scores and climb a live leaderboard. Fixtures come in from a football data API, predictions lock automatically at kickoff, and results and points are settled without manual work. Built for match-time spikes with PM2 cluster mode, Redis caching, rate limiting and indexed MySQL behind Nginx, and load-tested with k6 up to 2,000 virtual users.</p>
+        <div class="tags"><span>TypeScript</span><span>React</span><span>tRPC</span><span>MySQL</span><span>Redis</span><span>PM2</span></div>
       </div>
     </div>
   </div>
@@ -212,8 +219,8 @@ nav div a:hover,nav div a:focus-visible{color:var(--ink)}
         <h3>Stack</h3>
         <ul>
           <li>AI<small>PyTorch, Hugging Face Transformers, Qwen2-VL, Donut, RapidOCR, 4-bit quantization, GPU inference</small></li>
-          <li>Backend<small>Python (FastAPI, asyncio, aiogram, Telethon), Node.js and TypeScript, REST, webhooks</small></li>
-          <li>Infrastructure<small>Linux, systemd, Docker, Nginx, Caddy, PostgreSQL, MariaDB, SQLite</small></li>
+          <li>Backend<small>Python (FastAPI, asyncio, aiogram, Telethon), Node.js and TypeScript (Express, tRPC), Redis, REST, webhooks</small></li>
+          <li>Infrastructure<small>Linux, systemd, Docker, Nginx, Caddy, PM2, PostgreSQL, MySQL, MariaDB, SQLite</small></li>
           <li>Apps<small>React, Flutter, Telegram Mini Apps, Arabic right-to-left interfaces</small></li>
         </ul>
       </div>
@@ -247,6 +254,8 @@ nav div a:hover,nav div a:focus-visible{color:var(--ink)}
 .contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:0}
 .contact dt{color:#b3a9a4}
 .contact dd{margin:0;overflow-wrap:anywhere}
+.contact .btn{border-color:#f3ece8;color:#f3ece8}
+.contact .btn.p{background:#f3ece8;color:#111}
 </style>
 <footer class="band contact" id="contact">
   <div class="wrap">
@@ -257,6 +266,10 @@ nav div a:hover,nav div a:focus-visible{color:var(--ink)}
       <dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/ali-ibrahim-hussien">linkedin.com/in/ali-ibrahim-hussien</a></dd>
       <dt>Based in</dt><dd>Damascus, Syria · open to remote and relocation</dd>
     </dl>
+    <div class="cta">
+      <a class="btn p" href="Ali-Ibrahim-Hussien-CV-EN.pdf" download>CV (English)</a>
+      <a class="btn" href="Ali-Ibrahim-Hussien-CV-AR.pdf" download dir="rtl" lang="ar">السيرة الذاتية (عربي)</a>
+    </div>
   </div>
 </footer>
 
